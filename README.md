@@ -55,6 +55,10 @@ I am currently studying the NCFE Level 3 Certificate in Cyber Security Practices
 
 ## Projects
 
+### Staff MFA pilot for a fictional online shop
+
+A Level 3 portfolio exercise proposing how to roll out and verify multi-factor authentication (MFA) for staff. The [case study](projects/staff-mfa-pilot.md) covers enrolment, sign-in checks, account recovery and the decision to expand the pilot. No live systems were changed or tested.
+
 
 ### Online shop STRIDE threat model
 
