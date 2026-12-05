@@ -75,3 +75,10 @@ A learning exercise mapping a hypothetical online shop and applying the STRIDE m
 - **Spoofing:** stolen credentials or password-reset abuse could enable account takeover.
 - **Tampering:** changing basket, price, order, or stock data could lead to fraud or incorrect fulfilment.
 - **Repudiation:** insufficient audit records could make it harder to investigate disputed actions.
+
+
+## Recent Level 3 coursework
+
+I have continued developing my understanding of threat actors and motivations, security by design, sector risks, incident response planning, and the implementation of administrative, technical, and physical controls. Recent lessons also covered IDS and IPS, detection outcomes, and a guided exercise using built-in Windows tools to explore system settings and monitoring.
+
+See my [Level 3 security design, threats and controls study notes](study-notes/level-3-security-design-threats-and-controls.md) (coursework from 29 November–4 December 2026).
