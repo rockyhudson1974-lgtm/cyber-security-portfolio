@@ -82,3 +82,11 @@ A learning exercise mapping a hypothetical online shop and applying the STRIDE m
 I have continued developing my understanding of threat actors and motivations, security by design, sector risks, incident response planning, and the implementation of administrative, technical, and physical controls. Recent lessons also covered IDS and IPS, detection outcomes, and a guided exercise using built-in Windows tools to explore system settings and monitoring.
 
 See my [Level 3 security design, threats and controls study notes](study-notes/level-3-security-design-threats-and-controls.md) (coursework from 29 November–4 December 2026).
+
+
+## Recent coursework: 7–8 December 2026
+
+- Prepared [Level 3 threat intelligence, malware and social engineering notes](study-notes/level-3-threat-intelligence-malware-and-social-engineering.md), including a fictional AI-model incident post-mortem and OSINT considerations.
+- Prepared [Level 3 international cybersecurity and governance notes](study-notes/level-3-international-cybersecurity-and-governance.md), covering cross-border law, digital sovereignty, the Cybersecurity Tech Accord, AI dual-use, and zero-rating.
+
+These are study notes and coursework scenarios; they do not describe real-world security testing or an actual incident.
