@@ -37,3 +37,23 @@ The scenario is an exercise, not a real incident or assessment. It reinforced th
 ## Reflection
 
 Security controls support the protection of systems and information when people understand and use them consistently. Data protection depends on technical measures, staff awareness, physical security, and clear procedures for handling problems. A useful report turns identified issues into actions that have an owner, a deadline, and a way to confirm completion.
+
+
+## Management and operational controls
+
+The lessons distinguished management controls from operational controls. Management controls set the organisation's security direction through requirements, policies, oversight, risk decisions, and review. Operational controls put those requirements into practice through repeatable activities, assigned responsibilities, and day-to-day procedures. Both need clear ownership and review.
+
+## Control purpose categories
+
+Controls can also be grouped by what they are intended to do:
+
+- **Preventive:** reduce the chance an unwanted event occurs, such as access controls or secure configuration.
+- **Deterrent:** discourage attempts, for example visible monitoring notices or enforcement policies.
+- **Detective:** identify events or policy violations, such as alerts, logs, or intrusion detection.
+- **Corrective:** restore a safer state or reduce harm, such as applying a patch or removing malicious software.
+- **Compensating:** provide an alternative safeguard when a preferred control cannot be used, with the residual risk understood and approved.
+- **Directive:** tell people what is required, such as a policy, standard, or procedure.
+
+A control may serve more than one purpose. For example, a firewall rule can prevent unauthorised traffic, while firewall logging can help detect attempted connections. The appropriate control depends on the risk, environment, and evidence that it is working.
+
+Examples discussed across the lessons included identity and access management, staff awareness, firewalls, security updates and patching, backups and recovery, incident response, and physical access measures.
