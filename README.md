@@ -36,6 +36,9 @@ These are learning notes and fictional coursework scenarios. They do not claim p
 - [Testing and incident case studies](study-notes/level-3-testing-and-incident-case-studies.md) — testing approaches and defensive lessons from studied incidents.
 - [Security design, threats and controls](study-notes/level-3-security-design-threats-and-controls.md) — security by design, threat actors, sector risks, and control implementation.
 - [International cyber security and governance](study-notes/level-3-international-cybersecurity-and-governance.md) — cross-border law, digital sovereignty, industry commitments, AI dual-use, and zero-rating.
+- [WannaCry case study](study-notes/level-3-wannacry-case-study.md) — ransomware behaviour, global and NHS impact, defensive lessons, and ethical analysis.
+
+
 
 ## Projects
 
