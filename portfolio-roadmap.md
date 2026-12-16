@@ -8,24 +8,26 @@ This roadmap shows how I plan to build on my current cyber security study and pr
 - NCFE Level 3 Certificate in Cyber Security Practices — in progress.
 - Online-shop STRIDE threat model, created as a learning exercise.
 - Level 3 study notes covering foundations, security testing approaches, vulnerability scanning, and public incident case studies.
+- [Staff MFA pilot](projects/staff-mfa-pilot.md) with proposed checks for enrolment, enforcement and account recovery.
+- [CPD record](study-notes/continuing-professional-development.md) covering research, reflection and possible next steps.
 
-## Planned projects
+## Project progress
 
-### 1. Example risk register — Planned
+### 1. Example risk register — Worked example
 
-Create a risk register for a fictional small organisation or system. It will record example assets, threats, vulnerabilities, likelihood, impact, risk rating, proposed treatment, and residual risk. The scenario and ratings will be clearly identified as illustrative.
+The [fictional shop register](projects/online-shop-risk-register.csv) links four risks to decisions, owners and evidence. The projected scores are estimates. The next step is to challenge the likelihood assumptions and record how better evidence would change them.
 
-### 2. Security controls review — Planned
+### 2. Security controls review — Worked example
 
-Review a fictional system against selected security control themes, such as access management, patching, logging, backups, and data protection. Explain what evidence would be needed to assess each control and what gaps or follow-up actions might arise. This will be a learning exercise, not a formal audit or certification assessment.
+The [online shop review](projects/online-shop-controls-review.md) uses the five Cyber Essentials control areas. It distinguishes observed gaps in the example from missing evidence and proposes checks for the access issue. Verification is still outstanding.
 
 ### 3. Vulnerability assessment report — Planned
 
 Document an assessment carried out only in an authorised learning lab or coursework scenario. The report will state the scope, method, findings, severity rationale, suggested remediation, and limitations. No unauthorised systems will be tested.
 
-### 4. Incident response case study — Planned
+### 4. Incident response case study — Public incident analysis
 
-Analyse a public cyber incident or a fictional exercise. Summarise the incident, likely impacts, response priorities, lessons learned, and practical defensive improvements. This will be clearly presented as study and analysis, not participation in a real incident response.
+The [KnowBe4 case study](study-notes/knowbe4-remote-hire-case-study.md) separates the company’s reported timeline from a proposed analyst handover. The [WannaCry case study](study-notes/level-3-wannacry-case-study.md) looks at the operational consequences of a very different incident.
 
 ## How I will present each project
 

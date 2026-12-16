@@ -2,6 +2,13 @@
 
 I am building a career in cyber security through formal study and practical learning exercises. This portfolio records my progress, written coursework, and security analysis.
 
+## Featured work
+
+- [Online shop controls review and risk register](projects/online-shop-controls-review.md) — should the shop expand staff access when two order handlers can change other people’s permissions?
+- [KnowBe4 remote hire case study](study-notes/knowbe4-remote-hire-case-study.md) — how a team contained a device in about 25 minutes and what I would ask the next analyst to check.
+
+[Continuing professional development](study-notes/continuing-professional-development.md) · [Portfolio roadmap](portfolio-roadmap.md)
+
 ## Qualifications and study
 
 ### NCFE Level 2 Certificate in the Principles of Cyber Security — completed
@@ -38,8 +45,6 @@ These are learning notes and fictional coursework scenarios. They do not claim p
 - [International cyber security and governance](study-notes/level-3-international-cybersecurity-and-governance.md) — cross-border law, digital sovereignty, industry commitments, AI dual-use, and zero-rating.
 - [WannaCry case study](study-notes/level-3-wannacry-case-study.md) — ransomware behaviour, global and NHS impact, defensive lessons, and ethical analysis.
 
-
-
 ## Projects
 
 ### Online shop STRIDE threat model
@@ -49,6 +54,10 @@ A learning exercise mapping a hypothetical online shop and applying STRIDE to id
 ### Staff MFA pilot for a fictional online shop
 
 A Level 3 portfolio exercise proposing how to roll out and verify multi-factor authentication for staff. The [case study](projects/staff-mfa-pilot.md) covers enrolment, sign-in checks, account recovery, and deciding whether to expand a pilot. No live systems were changed or tested.
+
+### Cyber Essentials review and risk register
+
+The [worked example](projects/online-shop-controls-review.md) uses fictional records for five staff accounts and five laptops to distinguish control gaps from missing evidence. The [risk register](projects/online-shop-risk-register.csv) records four risks, who would address them and what evidence would support closing each one. All ratings and records are illustrative.
 
 ## Current direction
 
