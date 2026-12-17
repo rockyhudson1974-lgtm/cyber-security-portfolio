@@ -1,6 +1,6 @@
 # Continuing professional development
 
-**16 December 2026 · Level 3 study and independent research**
+**Updated 17 December 2026 · Course learning and independent research**
 
 I compared ways to develop as a junior cyber security analyst and work towards authorised penetration testing. For each option, I asked how I could show an employer what I had learnt.
 
@@ -9,8 +9,10 @@ I compared ways to develop as a junior cyber security analyst and work towards a
 | Date | Activity | What I took from it |
 | --- | --- | --- |
 | 10 December 2026 | Discussed the [KnowBe4 remote hire incident](knowbe4-remote-hire-case-study.md) and endpoint detection and response. | The team had to decide whether to contain the device before it knew who was using it. An analyst needs to separate observations from assumptions in the handover. |
-| 16 December 2026 | Compared structured learning, independent research and reflection. | My Level 3 course gives me a structure. Looking up other training helps me identify gaps. Reviewing a case helps me decide which skill to practise next. |
+| 16 December 2026 | Compared structured learning, independent research and reflection. | The Level 3 course gave me a structure. Looking up other training helps me identify gaps. Reviewing a case helps me decide which skill to practise next. |
 | 16 December 2026 | Compared Cyber Essentials, Security+, introductory penetration testing and AI security training. | I can use one fictional shop to explore several questions, from how access is approved to what evidence would justify closing a finding. |
+| 17 December 2026 | Completed the Level 3 course and considered [three AI ethics cases](ai-ethics-courtroom.md). | For an urgent lockout, I would ask who can restore access on a night shift and how long a legitimate user waits. |
+| 17 December 2026 | Applied earlier work on reporting and teamwork to a [shop access finding](../projects/online-shop-access-finding.md) and a [checkout handover](../projects/checkout-incident-handover.md). | The manager needs a decision and a deadline. The next analyst also needs the evidence, what is uncertain and the next check. |
 
 ## Training options I researched
 
@@ -30,8 +32,10 @@ While researching events, I came across the [SASIG session on generative AI and 
 
 **Example decision.** Keep the ticket in the support system. Use an approved template or ask an approved tool for a generic draft using invented details. A member of staff can check the wording against the refund policy and add the order details inside the support system. The [NCSC guidance on public AI tools](https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk) explains why sensitive information should stay out of public prompts.
 
-## Next task
+## Follow-up and next exercise
 
-Take the access issue in the [shop controls review](../projects/online-shop-controls-review.md) and write a short report for the shop manager. Include the business impact, a named role responsible for the fix and the evidence needed to close it. Leave the result open until that evidence exists.
+The [written finding for the shop manager](../projects/online-shop-access-finding.md) completes the reporting task I set on 16 December. The risk stays open. The simulated retest includes one missing result, so I cannot recommend sign-off.
+
+Next I would use the [Windows permissions plan](../projects/windows-folder-permissions.md) in an isolated, authorised lab. I would record all six actual outcomes, including failures, and compare them with the expected results before drawing a conclusion.
 
 [Portfolio](../README.md) · [Roadmap](../portfolio-roadmap.md)
